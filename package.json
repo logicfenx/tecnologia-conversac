@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/tecnologia-conversac",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a tecnologia-conversac",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/tecnologia-conversac.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://bitcu.co/tecnologia-conversacional-chatbot/"
+    },
+    "homepage": "https://bitcu.co/tecnologia-conversacional-chatbot/"
+}
